@@ -81,3 +81,56 @@ Feel free to reach out! [Contact Form](link-to-your-contact-form)
 
 We’re excited to see your unique creations! ✨  
 Happy coding, and good luck! 🍀  
+
+---
+
+PORTFOLIO_DOCUMENTATION.md
+
+# Mlungisi Magwaza - Portfolio
+
+## About the Project
+
+This is my personal portfolio website created to showcase my skills, interests, and projects.  
+It reflects my learning journey in web development, Python programming, and cybersecurity.  
+
+The site includes sections about me, my education, projects I have worked on, and ways to contact me.  
+It also has a link to download my CV.
+
+---
+
+## Features
+
+- Responsive design that works on all screen sizes  
+- About me section with a short introduction  
+- Education details from my current studies  
+- A list of my projects with brief descriptions  
+- Contact information with email and GitHub links  
+- Option to download my CV in PDF format  
+
+---
+
+## Built With
+
+- HTML5 for the structure  
+- CSS3 for styling and layout  
+- No external frameworks or libraries (coded from scratch)  
+
+---
+
+## File Structure
+
+```plaintext
+July2025Cohort-Hackathon1/
+│-- index.html           # Main webpage with portfolio content
+│-- style.css            # Stylesheet controlling layout and design
+│-- magwaza cv.pdf       # Downloadable CV file in PDF format
+│-- README.md            # This documentation file
+
+## Contact
+
+If you'd like to get in touch, feel free to reach out via:
+
+- **Email:** [mlungisimagwaza51@gmail.com](mailto:mlungisimagwaza51@gmail.com)  
+- **GitHub:** [https://github.com/Magwaza51](https://github.com/Magwaza51)  
+
+I welcome questions, collaboration opportunities, or feedback!

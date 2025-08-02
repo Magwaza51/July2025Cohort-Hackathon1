@@ -1,0 +1,115 @@
+/* ===== BASE STYLES (Apply to all devices) ===== */
+body {
+  font-family: Arial, sans-serif; /* Clean and readable font */
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4; /* Light gray background */
+  color: #333; /* Dark gray text for readability */
+}
+
+/* ===== HEADER STYLES ===== */
+header {
+  background-color: #0077cc; /* Blue background */
+  color: white; /* White text for contrast */
+  text-align: center;
+  margin: auto;
+  padding: 2rem 1rem;
+  margin-bottom: 1rem;
+  border-radius: 8px; /* Rounded edges */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05); /* Subtle shadow */
+}
+
+header h1 {
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+}
+
+header .title {
+  font-size: 1.2rem;
+  opacity: 0.9; /* Slight transparency */
+}
+
+/* ===== SECTION STYLES ===== */
+section {
+  margin: auto;
+  padding: 2rem 1rem;
+  background: white;
+  margin-bottom: 1rem;
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+  color: #0077cc; /* Matching header blue */
+  margin-top: 0;
+}
+
+/* ===== LIST STYLES ===== */
+ul {
+  padding-left: 20px;
+}
+
+/* ===== DOWNLOAD BUTTON ===== */
+.download-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background-color: #0077cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: background-color 0.3s ease; /* Smooth hover effect */
+}
+
+.download-btn:hover {
+  background-color: #005fa3; /* Darker blue on hover */
+}
+
+/* ===== FOOTER ===== */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #eee;
+  margin-top: 1rem;
+}
+
+/* ===== RESPONSIVE DESIGN (Media Queries) ===== */
+
+/* Small Smartphones (up to 480px) */
+@media screen and (max-width: 480px) {
+  header h1 {
+    font-size: 1.5rem; /* Smaller title */
+  }
+  header .title {
+    font-size: 0.9rem;
+  }
+  section {
+    padding: 1rem; /* Reduce section padding */
+  }
+  .download-btn {
+    width: 50%; /* Smaller button on mobile */
+  }
+}
+
+/* Large Smartphones (481px to 640px) */
+@media screen and (min-width: 481px) and (max-width: 640px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+  header .title {
+    font-size: 1rem;
+  }
+  section {
+    padding: 1.2rem;
+  }
+}
+
+/* Laptops (1024px to 1280px) */
+@media screen and (min-width: 1024px) and (max-width: 1280px) {
+  header h1 {
+    font-size: 2.2rem;
+  }
+  header .title {
+    font-size: 1.2rem;
+  }
+}
